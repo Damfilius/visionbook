@@ -467,7 +467,7 @@ V_Z
 +
 \frac{1}{f}
 \begin{bmatrix}
-xy & -f^2-x^2) & f y \\
+xy & -f^2-x^2 & f y \\
 f^2+y^2 & -xy & -f x  
 \end{bmatrix}
 \begin{bmatrix}
